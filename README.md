@@ -11,7 +11,6 @@ A cross-platform React Native (Expo) and Cloud Firestore mobile application supp
 ## Demo Login Credentials
 | Role | Email | Password |
 | :--- | :--- | :--- |
-
 | **Admin** | admin@califnco.com / Test@1234
 | **Dealer** | `dealer@califnco.com / Test@1234
 | **Customer** | customer@califnco.com / Test@1234
